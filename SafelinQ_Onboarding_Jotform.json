@@ -1,0 +1,295 @@
+{
+  "title": "SafelinQ Client Onboarding Form",
+  "height": "539",
+  "questions": [
+    {
+      "type": "control_head",
+      "text": "SafelinQ Client Onboarding Form",
+      "subHeader": "Welcome! Please complete this form so we can get your project started. All information is kept strictly confidential.",
+      "order": "1",
+      "name": "header_1"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 1: COMPANY INFORMATION",
+      "order": "2",
+      "name": "section_1",
+      "labelAlign": "Left",
+      "bold": "Yes",
+      "italic": "No"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Legal Company Name",
+      "order": "3",
+      "name": "company_name",
+      "required": "Yes",
+      "hint": "Your full legal business name"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Website URL",
+      "order": "4",
+      "name": "website",
+      "required": "No",
+      "hint": "https://yourcompany.com"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Industry / Sector",
+      "order": "5",
+      "name": "industry",
+      "required": "No",
+      "hint": "e.g. FinTech, Healthcare, E-commerce"
+    },
+    {
+      "type": "control_dropdown",
+      "text": "Company Size",
+      "order": "6",
+      "name": "company_size",
+      "required": "No",
+      "options": "Select...\n1-10 employees\n11-50 employees\n51-200 employees\n200+ employees"
+    },
+    {
+      "type": "control_textbox",
+      "text": "State / Country",
+      "order": "7",
+      "name": "location",
+      "required": "No",
+      "hint": "e.g. New York, USA"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 2: PRIMARY CONTACT",
+      "order": "8",
+      "name": "section_2",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_fullname",
+      "text": "Full Name",
+      "order": "9",
+      "name": "contact_name",
+      "required": "Yes"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Job Title",
+      "order": "10",
+      "name": "job_title",
+      "required": "No"
+    },
+    {
+      "type": "control_email",
+      "text": "Email Address",
+      "order": "11",
+      "name": "email",
+      "required": "Yes"
+    },
+    {
+      "type": "control_phone",
+      "text": "Phone Number",
+      "order": "12",
+      "name": "phone",
+      "required": "No"
+    },
+    {
+      "type": "control_checkbox",
+      "text": "Preferred Communication Method",
+      "order": "13",
+      "name": "communication",
+      "required": "No",
+      "options": "Email\nPhone Call\nVideo Call (Zoom / Teams)\nSlack / Messaging App"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 3: BILLING CONTACT (if different from above)",
+      "order": "14",
+      "name": "section_3",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_fullname",
+      "text": "Billing Contact Name",
+      "order": "15",
+      "name": "billing_name",
+      "required": "No"
+    },
+    {
+      "type": "control_email",
+      "text": "Billing Email",
+      "order": "16",
+      "name": "billing_email",
+      "required": "No"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Billing Address",
+      "order": "17",
+      "name": "billing_address",
+      "required": "No"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 4: PROJECT INFORMATION",
+      "order": "18",
+      "name": "section_4",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Project Name / Working Title",
+      "order": "19",
+      "name": "project_name",
+      "required": "Yes"
+    },
+    {
+      "type": "control_checkbox",
+      "text": "Project Type",
+      "order": "20",
+      "name": "project_type",
+      "required": "No",
+      "options": "New software / application build\nRedesign or rebuild of existing system\nFeature additions to existing codebase\nIntegration / API development\nConsulting / technical advisory\nOther"
+    },
+    {
+      "type": "control_checkbox",
+      "text": "Primary Platform(s)",
+      "order": "21",
+      "name": "platform",
+      "required": "No",
+      "options": "Web (Browser-based)\nMobile - iOS\nMobile - Android\nDesktop Application\nBackend / API only\nOther"
+    },
+    {
+      "type": "control_textarea",
+      "text": "Describe Your Project Goals",
+      "order": "22",
+      "name": "project_goals",
+      "required": "Yes",
+      "hint": "What problem does this solve? What does success look like?"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 5: TIMELINE & BUDGET",
+      "order": "23",
+      "name": "section_5",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_datetime",
+      "text": "Desired Start Date",
+      "order": "24",
+      "name": "start_date",
+      "required": "No"
+    },
+    {
+      "type": "control_datetime",
+      "text": "Target Go-Live / Completion Date",
+      "order": "25",
+      "name": "end_date",
+      "required": "No"
+    },
+    {
+      "type": "control_radio",
+      "text": "Budget Range",
+      "order": "26",
+      "name": "budget",
+      "required": "No",
+      "options": "Under $10,000\n$10,000 - $25,000\n$25,000 - $50,000\n$50,000 - $100,000\n$100,000+\nTo be determined / flexible"
+    },
+    {
+      "type": "control_radio",
+      "text": "Has a budget been approved internally?",
+      "order": "27",
+      "name": "budget_approved",
+      "required": "No",
+      "options": "Yes\nNo - pending approval\nNot applicable"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 6: TECHNICAL ENVIRONMENT",
+      "order": "28",
+      "name": "section_6",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Preferred Languages / Frameworks",
+      "order": "29",
+      "name": "tech_stack",
+      "required": "No",
+      "hint": "e.g. React, Node.js, Python, Django"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Cloud Provider Preference",
+      "order": "30",
+      "name": "cloud",
+      "required": "No",
+      "hint": "AWS, Azure, GCP, or Other"
+    },
+    {
+      "type": "control_textbox",
+      "text": "Existing Systems to Integrate With",
+      "order": "31",
+      "name": "integrations",
+      "required": "No"
+    },
+    {
+      "type": "control_radio",
+      "text": "Do you have existing documentation or designs?",
+      "order": "32",
+      "name": "existing_docs",
+      "required": "No",
+      "options": "Yes - I will share them at kickoff\nPartial - some documentation exists\nNo - starting from scratch"
+    },
+    {
+      "type": "control_text",
+      "text": "SECTION 7: HOW DID YOU HEAR ABOUT US?",
+      "order": "33",
+      "name": "section_7",
+      "labelAlign": "Left",
+      "bold": "Yes"
+    },
+    {
+      "type": "control_radio",
+      "text": "Referral Source",
+      "order": "34",
+      "name": "referral",
+      "required": "No",
+      "options": "Referral\nGoogle Search\nLinkedIn\nSocial Media\nIndustry Event / Conference\nOther"
+    },
+    {
+      "type": "control_textbox",
+      "text": "If referred, who referred you?",
+      "order": "35",
+      "name": "referral_name",
+      "required": "No"
+    },
+    {
+      "type": "control_textarea",
+      "text": "Additional Notes",
+      "order": "36",
+      "name": "notes",
+      "required": "No",
+      "hint": "Anything else we should know before our first call?"
+    },
+    {
+      "type": "control_signature",
+      "text": "Client Signature",
+      "order": "37",
+      "name": "signature",
+      "required": "Yes"
+    },
+    {
+      "type": "control_button",
+      "text": "Submit Onboarding Form",
+      "order": "38",
+      "name": "submit"
+    }
+  ]
+}
